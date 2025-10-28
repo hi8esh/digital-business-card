@@ -6,7 +6,7 @@ function Info() {
     return (
         <>
             <div className="info--container">
-                    <img src="../assets/profile-pic.png" alt="Profile Picture" className="profile--pic" />
+                    <img src="/assets/profile-pic.png" alt="Profile Picture" className="profile--pic" />
                     <h1 className="name--text">Hitesh Singh Solanki</h1>
                     <h2 className="job--title">Software Developer</h2>
                     <h3 className="website--link">hiteshsinghsolanki.website</h3>
